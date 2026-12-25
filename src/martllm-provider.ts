@@ -25,10 +25,6 @@ export const MARTLLM_BASE_URL = 'https://api.martllm.com/v1';
 export type MartLLMChatModelId =
   | 'deepseek/deepseek-v4-flash'
   | 'deepseek/deepseek-v4.1-flash'
-  | 'anthropic/claude-opus-5.5'
-  | 'anthropic/claude-sonnet-5.5'
-  | 'anthropic/claude-haiku-4.5'
-  | 'openai/gpt-5.5'
   | 'google/gemini-3.5-flash'
   | 'google/gemini-3.1-flash-lite'
   | 'google/gemini-3.1-pro'
@@ -138,7 +134,7 @@ export interface MartLLMProvider extends ProviderV4 {
  * Create a MartLLM provider for the Vercel AI SDK.
  *
  * ```ts
- * import { createMartLLM } from '@martllm/ai-sdk-provider';
+ * import { createMartLLM } from 'ai-sdk-provider-martllm';
  * const martllm = createMartLLM({ apiKey: process.env.MARTLLM_API_KEY });
  * ```
  */

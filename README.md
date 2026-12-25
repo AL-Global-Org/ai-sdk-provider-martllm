@@ -49,7 +49,7 @@ const { text, usage } = await generateText({
 ```
 
 Any chat model id from <https://martllm.com/models> works, for example
-`anthropic/claude-sonnet-5.5`, `google/gemini-3.5-flash` or `moonshotai/kimi-k3`.
+`google/gemini-3.5-flash` or `moonshotai/kimi-k3`.
 `usage.raw.cost_usd` is what the call cost, in US dollars.
 
 ## Stream
